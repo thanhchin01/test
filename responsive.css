@@ -1,0 +1,255 @@
+/* ==========================================================================
+   Responsive Design System for Reanty
+   ========================================================================== */
+
+/* Large Tablets & Small Desktops (max-width: 1024px) */
+@media (max-width: 1024px) {
+    .hero-title {
+        font-size: 48px;
+    }
+    .about-section {
+        gap: 60px;
+    }
+    .about-dream, .about-today {
+        gap: 30px;
+    }
+    .testimonial-content-wrapper {
+        gap: 40px;
+    }
+}
+
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    /* Top Bar */
+    .top-bar-info {
+        gap: 12px;
+    }
+    
+    /* Hero section */
+    .hero-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+        padding-top: 40px;
+        padding-bottom: 40px;
+    }
+    .hero-content {
+        text-align: center;
+    }
+    .search-widget {
+        flex-direction: column;
+        border-radius: 24px;
+        padding: 20px;
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    .search-field {
+        border-right: none;
+        border-bottom: 1px solid var(--border-glass);
+        padding: 12px 0;
+        width: 100%;
+    }
+    .search-btn {
+        padding: 16px;
+        justify-content: center;
+        margin-top: 12px;
+        width: 100%;
+    }
+    
+    /* About section */
+    .about-section {
+        gap: 60px;
+    }
+    .about-dream, .about-today {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    .dream-img {
+        height: 380px;
+    }
+    .today-grid {
+        height: 340px;
+    }
+
+    /* Services Section */
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    /* Testimonials */
+    .testimonial-content-wrapper {
+        flex-direction: column;
+        gap: 40px;
+        text-align: center;
+    }
+    .testimonial-text-block {
+        text-align: center;
+    }
+    .testimonial-image-container {
+        width: 220px;
+        height: 250px;
+        margin: 0 auto;
+    }
+    .quote-mark {
+        margin-bottom: 10px;
+    }
+    
+    /* Contact Us */
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+    .contact-info-col {
+        text-align: center;
+    }
+    .contact-features li {
+        justify-content: center;
+    }
+    .contact-art-wrapper {
+        margin: 40px auto 0;
+    }
+    
+    /* Footer */
+    .footer-top {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 50px 30px;
+    }
+}
+
+/* Mobile Devices (max-width: 768px) */
+@media (max-width: 768px) {
+    /* Top Bar */
+    .top-bar-info span {
+        display: none;
+    }
+    .top-bar-container {
+        justify-content: center;
+        gap: 16px;
+    }
+
+    /* Header Navigation */
+    .nav-links, .nav-actions {
+        display: none;
+    }
+    .mobile-toggle {
+        display: flex;
+    }
+    
+    /* Hero section */
+    .hero-title {
+        font-size: 38px;
+    }
+    .hero-subtitle {
+        font-size: 15px;
+    }
+    .hero-right-visual {
+        max-width: 100%;
+        margin-top: 20px;
+    }
+    .widget-revenue {
+        left: 10px;
+        bottom: 10px;
+    }
+    .widget-video {
+        right: 10px;
+        top: 10px;
+    }
+    
+    /* Market / Rooms */
+    .market-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+    .market-tabs {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+    .property-img-wrapper {
+        height: 320px;
+    }
+    .property-details {
+        padding: 16px;
+        width: calc(100% - 50px);
+    }
+    .property-arrow {
+        width: 50px;
+        height: 48px;
+    }
+    
+    /* Unit Divider */
+    .unit-badge {
+        left: 20px;
+    }
+    .unit-card {
+        width: calc(100% - 40px);
+        left: 20px;
+    }
+    
+    /* Slider Arrows */
+    .slider-arrow {
+        display: none;
+    }
+    .testimonial-slider {
+        justify-content: center;
+    }
+    
+    /* Services Section */
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    /* Projects */
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Small Mobile (max-width: 576px) */
+@media (max-width: 576px) {
+    /* Top Bar */
+    .top-bar-container {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+    .section-title {
+        font-size: 28px !important;
+    }
+    .services-container .section-title,
+    .market-title-area .section-title,
+    .testimonials-section .section-title,
+    .projects-section .section-title,
+    .contact-title {
+        font-size: 28px !important;
+    }
+    .dream-img {
+        height: 280px;
+    }
+    .today-grid {
+        height: 240px;
+    }
+    
+    /* Footer */
+    .footer-top {
+        grid-template-columns: 1fr;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .footer-bottom-left {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    /* Contact Form card padding */
+    .contact-form-card {
+        padding: 24px;
+    }
+}

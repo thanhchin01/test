@@ -1,0 +1,869 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trọ Mới - Nền tảng tìm kiếm và quản lý phòng trọ thông minh hàng đầu Việt Nam. Hàng ngàn phòng trọ chất lượng đã được xác thực an toàn.">
+    <title>Trọ Mới - Tìm Phòng Trọ & Căn Hộ Xác Thực Thông Minh</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header id="header">
+        <!-- Top Info Bar -->
+        <div class="top-bar">
+            <div class="top-bar-container">
+                <div class="top-bar-info">
+                    <a href="mailto:Info@webmail.com">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        Info@webmail.com
+                    </a>
+                    <span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        547 ns tower St. anglo City, USA
+                    </span>
+                </div>
+                <div class="top-bar-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="Youtube">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8c-1.1 0-2 .9-2 2v4"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Navigation Bar -->
+        <nav class="navbar">
+            <a href="#" class="logo">
+                <span class="logo-icon"></span>
+                <span class="logo-text">Reanty<span class="logo-dot">.</span></span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Feature</a></li>
+                <li><a href="#market">Market</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#cta">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="#" class="btn-login">Log In</a>
+                <a href="#" class="btn-signup">Sign Up</a>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find the best Real <br>Estate on your <br>country<span class="hero-period">.</span>
+                    <span class="arrow-container">
+                        <svg viewBox="0 0 150 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10 20C20 70, 110 85, 125 45C135 20, 80 10, 60 40C50 60, 80 85, 140 50" stroke="#ff5a3c" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M125 45 L142 50 L135 34" stroke="#ff5a3c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                </h1>
+                <p class="hero-subtitle">With over 1 million homes for sale available on the website, Renting can match you with a house.</p>
+                <div class="hero-actions-bar">
+                    <a href="#" class="btn-membership">Start membership &gt;</a>
+                </div>
+                <div class="hero-tabs">
+                    <div class="tab-items">
+                        <div class="tab-item active">HOUSE 1</div>
+                        <div class="tab-item">HOUSE 2</div>
+                        <div class="tab-item">HOUSE 3</div>
+                    </div>
+                    <div class="tab-pagination">
+                        <span class="page-line"></span>
+                        <span class="page-num active">1</span>
+                        <span class="page-num">2</span>
+                        <span class="page-num">3</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-box">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="Beautiful Villa" class="visual-img">
+                    <!-- Overlay revenue widget -->
+                    <div class="widget-revenue">
+                        <div class="widget-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ff5a3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" fill="rgba(255, 90, 60, 0.1)"></circle>
+                                <line x1="12" y1="16" x2="12" y2="12"></line>
+                                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                                <path d="M9 16v-2m6 2v-4"></path>
+                            </svg>
+                        </div>
+                        <div class="widget-data">
+                            <h3>$7454.21</h3>
+                            <p>Revenue</p>
+                        </div>
+                    </div>
+                    <!-- Overlay Play button -->
+                    <div class="widget-play">
+                        <span>How it works</span>
+                        <button class="btn-play-circle" aria-label="Play Video">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <!-- Top Section: Guides Cards -->
+        <div class="about-guides">
+            <div class="section-header">
+                <h2 class="section-title">Commercial Real Estate<br>And Office</h2>
+                <p class="section-desc">Work with Renting brokers who help you to get started with smart tools to.</p>
+            </div>
+            <div class="guides-grid">
+                <div class="guide-card">
+                    <div class="guide-icon-wrapper">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="12" cy="7" r="4"></circle>
+                            <line x1="12" y1="11" x2="12" y2="13"></line>
+                        </svg>
+                    </div>
+                    <h3>Buyer Guides</h3>
+                    <p>Nurture valuable leads into customers, and turn one time.</p>
+                </div>
+                <div class="guide-card active">
+                    <div class="guide-icon-wrapper">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <circle cx="12" cy="12" r="3"></circle>
+                            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                        </svg>
+                    </div>
+                    <h3>Renter Guides</h3>
+                    <p>Build brand awareness on the top social media networks.</p>
+                </div>
+                <div class="guide-card">
+                    <div class="guide-icon-wrapper">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3>Seller Guides</h3>
+                    <p>Get professionally-written content that attracts qualified.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Middle Section: Dream Living Spaces -->
+        <div class="about-dream">
+            <div class="dream-visual">
+                <div class="dream-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="Modern Interior" class="dream-img">
+                    <div class="rating-badge">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="#ff5a3c">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                        <span>5 Star Rating</span>
+                    </div>
+                </div>
+            </div>
+            <div class="dream-content">
+                <h2 class="dream-title">Dream Living Spaces<br>Setting New Build</h2>
+                <p class="dream-desc">SaaSWire Web is a wireframe kit that has more than 15 popular categories and more than 200 screens.</p>
+                
+                <div class="dream-features-list">
+                    <div class="dream-feature-item">
+                        <div class="df-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="#ff5a3c" stroke-width="2" fill="none">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            </svg>
+                        </div>
+                        <div class="df-text">
+                            <h3>The perfect Rsidencye</h3>
+                            <p>Take a deep dive and browse origin neighborhood photos.</p>
+                        </div>
+                    </div>
+                    <div class="dream-feature-item active">
+                        <div class="df-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="#ff5a3c" stroke-width="2" fill="none">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <div class="df-text">
+                            <h3>Global Arhitect Experts</h3>
+                            <p>Take a deep dive and browse origin neighborhood photos.</p>
+                        </div>
+                    </div>
+                    <div class="dream-feature-item">
+                        <div class="df-icon">
+                            <svg viewBox="0 0 24 24" width="24" height="24" stroke="#ff5a3c" stroke-width="2" fill="none">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <line x1="2" y1="12" x2="22" y2="12"></line>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                            </svg>
+                        </div>
+                        <div class="df-text">
+                            <h3>Built-in a storage capable</h3>
+                            <p>Take a deep dive and browse origin neighborhood photos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Section: Today Sells Properties -->
+        <div class="about-today">
+            <div class="today-content">
+                <span class="today-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ff5a3c" stroke-width="2">
+                        <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    </svg>
+                    About home
+                </span>
+                <h2 class="today-title">Today Sells Properties</h2>
+                <p class="today-desc">SaaSWire Web is a wireframe kit that has more than 15 popular categories and more than 200 screens.</p>
+                <ul class="today-list">
+                    <li>Live Music concert at Newyork</li>
+                    <li>Our best boat Tour is | as t for you</li>
+                    <li>Live Music concert at Newyork</li>
+                    <li>Our best boat Tour is | as t for you</li>
+                    <li>Live Music concert at Newyork</li>
+                </ul>
+                
+                <div class="hero-tabs" style="margin-top: 30px;">
+                    <div class="tab-items">
+                        <div class="tab-item active">HOUSE 1</div>
+                        <div class="tab-item">HOUSE 2</div>
+                        <div class="tab-item">HOUSE 3</div>
+                    </div>
+                    <div class="tab-pagination">
+                        <span class="page-line"></span>
+                        <span class="page-num active">1</span>
+                        <span class="page-num">2</span>
+                        <span class="page-num">3</span>
+                    </div>
+                </div>
+            </div>
+            <div class="today-visual">
+                <div class="today-grid">
+                    <div class="grid-img-large">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=600&q=80" alt="Luxury Villa">
+                    </div>
+                    <div class="grid-stacked">
+                        <div class="grid-img-small">
+                            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=600&q=80" alt="Kitchen">
+                        </div>
+                        <div class="grid-img-small">
+                            <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=600&q=80" alt="Bathroom">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features / Services Section -->
+    <section id="features" class="services-section">
+        <div class="services-container">
+            <div class="section-header">
+                <h2 class="section-title">Services provide for you</h2>
+                <p class="section-desc">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration.</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M2 4h2v12h16V4h2v15H2V4zm3 5a2 2 0 1 1 4 0 2 2 0 0 1-4 0zm10 0a2 2 0 1 1 4 0 2 2 0 0 1-4 0zM4 11v4h16v-4H4z"></path>
+                        </svg>
+                    </div>
+                    <h3>Bed Rooms</h3>
+                    <p>Desktop publishing software like aldus page maker including</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M2 11h20v2H2v-2zm2-4h2V5a1 1 0 0 1 2 0v2h8V5a1 1 0 0 1 2 0v2h2v4H4V7zm0 6h16v2H4v-2zm4 4h8v2H8v-2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Swimming pool</h3>
+                    <p>React creative agency amet, consec tetur adipiscing elit.</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M5 5v14h14L5 5zm2 4.83L14.17 17H7V9.83zM3 3v18h18L3 3z"></path>
+                        </svg>
+                    </div>
+                    <h3>Copywriting content</h3>
+                    <p>The standard chunk of used since the 1500s is reproduced</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 2.22l7 6.3V18h-2v-6H7v6H5v-6.48l7-6.3z"></path>
+                        </svg>
+                    </div>
+                    <h3>Smart Home</h3>
+                    <p>The standard chunk of used since the 1500s is reproduced</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+                
+                <!-- Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M4 4h16v16H4V4zm2 2v12h12V6H6zm3 2h6v2H9V8zm0 4h6v2H9v-2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Libarary area</h3>
+                    <p>Desktop publishing software like aldus page maker including</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+                
+                <!-- Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="#ff5a3c">
+                            <path d="M12 2a5 5 0 1 0 5 5 5 5 0 0 0-5-5zm0 8a3 3 0 1 1 3-3 3 3 0 0 1-3 3zm9 11v-1a7 7 0 0 0-14 0v1h2v-1a5 5 0 0 1 10 0v1h2z"></path>
+                        </svg>
+                    </div>
+                    <h3>Responsive Duity</h3>
+                    <p>React creative agency amet, consec tetur adipiscing elit.</p>
+                    <a href="#" class="service-link">Learn more <span class="arrow">&rarr;</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Property (Market) Section -->
+    <section id="rooms" class="market-section">
+        <div class="market-header">
+            <div class="market-title-area">
+                <h2 class="section-title">Featured Property</h2>
+                <p class="section-desc">Find your suitable house here and stay safe and relaxe with pleasure</p>
+            </div>
+            <div class="market-tabs">
+                <span class="market-tab active">Appartment</span>
+                <span class="market-tab">Vila</span>
+                <span class="market-tab">Land</span>
+            </div>
+        </div>
+        
+        <div class="market-grid">
+            <!-- Property 1 -->
+            <div class="property-card active">
+                <div class="property-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=600&q=80" alt="Stokes Appartment">
+                </div>
+                <div class="property-content">
+                    <div class="property-details">
+                        <h3>The Stokes Appartment</h3>
+                        <p class="property-location">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Cleveland, United States
+                        </p>
+                        <span class="property-price">$2,32,120</span>
+                    </div>
+                    <button class="property-arrow" aria-label="View Details">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Property 2 -->
+            <div class="property-card">
+                <div class="property-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1598228723793-52759bba2457?auto=format&fit=crop&w=600&q=80" alt="Stokes Appartment">
+                </div>
+                <div class="property-content">
+                    <div class="property-details">
+                        <h3>The Stokes Appartment</h3>
+                        <p class="property-location">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Cleveland, United States
+                        </p>
+                        <span class="property-price">$2,32,120</span>
+                    </div>
+                    <button class="property-arrow" aria-label="View Details">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Property 3 -->
+            <div class="property-card">
+                <div class="property-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=600&q=80" alt="Stokes Appartment">
+                </div>
+                <div class="property-content">
+                    <div class="property-details">
+                        <h3>The Stokes Appartment</h3>
+                        <p class="property-location">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            Cleveland, United States
+                        </p>
+                        <span class="property-price">$2,32,120</span>
+                    </div>
+                    <button class="property-arrow" aria-label="View Details">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="market-actions">
+            <a href="#" class="btn-e    <!-- Unit Preview Divider Banner -->
+    <section class="unit-divider-section">
+        <div class="unit-divider-bg">
+            <div class="unit-badge">
+                <span class="unit-label">UNIT NO.</span>
+                <span class="unit-val">9A</span>
+            </div>
+            <div class="unit-card">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=150&q=80" alt="Unit 9A" class="unit-img">
+                <div class="unit-info">
+                    <span class="unit-price">$4,000</span>
+                    <span class="unit-address">242 Metric way</span>
+                    <div class="unit-specs">
+                        <span><span class="spec-icon">🛏️</span> 2</span>
+                        <span><span class="spec-icon">🛁</span> 2</span>
+                        <span><span class="spec-icon">📐</span> 500sqf</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-header">
+            <h2 class="section-title">What our customers are saying</h2>
+            <p class="section-desc">We make sure you have a fine distance with the sickness. We make you never lose hope.</p>
+        </div>
+        
+        <div class="testimonial-slider">
+            <button class="slider-arrow arrow-prev" aria-label="Previous testimonial">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            
+            <div class="testimonial-content-wrapper">
+                <div class="testimonial-image-container">
+                    <div class="testimonial-img-outline"></div>
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80" alt="Yunus Seyhan" class="testimonial-img">
+                </div>
+                
+                <div class="testimonial-text-block">
+                    <span class="quote-mark">“</span>
+                    <p class="testimonial-quote">We make sure you have a fine distance with the sickness. We make you never lose hope. We make sure you have with the sickness.</p>
+                    <div class="testimonial-rating">
+                        ★ ★ ★ ★ ★
+                    </div>
+                    <h4 class="testimonial-author">Yunus Seyhan</h4>
+                    <span class="testimonial-title">Postgraduate Student</span>
+                </div>
+            </div>
+            
+            <button class="slider-arrow arrow-next" aria-label="Next testimonial">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="section-header">
+            <h2 class="section-title">We build more projects<br>successful</h2>
+        </div>
+        
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="San Francisco">
+                <div class="project-overlay">
+                    <h3>San Francisco, California</h3>
+                    <a href="#" class="btn-see-more">See more &gt;</a>
+                </div>
+            </div>
+            
+            <!-- Project 2 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=600&q=80" alt="Washington DC">
+                <div class="project-overlay">
+                    <h3>Washington DC</h3>
+                    <a href="#" class="btn-see-more">See more &gt;</a>
+                </div>
+            </div>
+            
+            <!-- Project 3 -->
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=600&q=80" alt="Chicago">
+                <div class="project-overlay">
+                    <h3>Chicago</h3>
+                    <a href="#" class="btn-see-more">See more &gt;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-box">
+            <div class="newsletter-input-wrapper">
+                <span class="mail-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#94a3b8" stroke-width="2">
+                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                        <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                </span>
+                <input type="email" placeholder="Enter your email here" aria-label="Email address">
+                <button type="submit" class="btn-subscribe">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+        <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+        <div class="section-header">
+            <h2 class="section-title">From our blog</h2>
+            <p class="section-desc">Find your suitable house here and stay safe and relaxe with pleasure</p>
+        </div>
+        
+        <div class="blog-grid">
+            <!-- Blog Card 1 -->
+            <div class="blog-card active">
+                <div class="blog-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=600&q=80" alt="Blog Post 1">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        Rentals
+                    </span>
+                    <h3>How to rent a home very easily?</h3>
+                    <p class="blog-excerpt">How to rent a home very easily in this pandemic situation. You can rent house through using our platform...</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            3 years ago
+                        </span>
+                        <span class="blog-author">By Mike Hesson</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Blog Card 2 -->
+            <div class="blog-card">
+                <div class="blog-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80" alt="Blog Post 2">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        Rentals
+                    </span>
+                    <h3>How to rent a home very easily?</h3>
+                    <p class="blog-excerpt">How to rent a home very easily in this pandemic situation. You can rent house through using our platform...</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            3 years ago
+                        </span>
+                        <span class="blog-author">By Mike Hesson</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Blog Card 3 -->
+            <div class="blog-card">
+                <div class="blog-img-wrapper">
+                    <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=600&q=80" alt="Blog Post 3">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-tag">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                        Rentals
+                    </span>
+                    <h3>How to rent a home very easily?</h3>
+                    <p class="blog-excerpt">How to rent a home very easily in this pandemic situation. You can rent house through using our platform...</p>
+                    <div class="blog-meta">
+                        <span class="blog-date">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                            3 years ago
+                        </span>
+                        <span class="blog-author">By Mike Hesson</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="blog-actions">
+            <a href="#" class="btn-read-all">Read All</a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <div class="contact-info-col">
+                <span class="contact-subtitle">Contact with us</span>
+                <h2 class="contact-title">Looking For To Buy A Property?</h2>
+                <p class="contact-desc">Browse our property listing and find your best and suitable home or house for sale, rent and buying. It's so easy and fast.</p>
+                
+                <ul class="contact-features">
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Archit ecto beatae vitae dicta sunt
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Largest global RealEstate market
+                    </li>
+                    <li>
+                        <span class="check-icon">✓</span>
+                        Nor again is there anyone
+                    </li>
+                </ul>
+                
+                <div class="contact-art-wrapper">
+                    <div class="art-block-main"></div>
+                    <div class="art-block-red"></div>
+                    <div class="art-block-black"></div>
+                </div>
+            </div>
+            
+            <div class="contact-form-col">
+                <div class="contact-form-card">
+                    <h3>Contact Us</h3>
+                    <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã gửi tin nhắn!');">
+                        <div class="form-group">
+                            <label for="contact-name">Name</label>
+                            <input type="text" id="contact-name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Email</label>
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" placeholder="Enter your message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit-contact">Send</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <!-- Col 1: Brand -->
+            <div class="footer-col brand-col">
+                <a href="#" class="footer-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="#ff5a3c" class="logo-icon">
+                        <path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"></path>
+                    </svg>
+                    <span class="logo-text">Reanty<span class="logo-dot">.</span></span>
+                </a>
+                <p class="brand-text">With over 1 million homes for sale available on the website.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="LinkedIn" class="social-box">in</a>
+                    <a href="#" aria-label="Facebook" class="social-box">f</a>
+                    <a href="#" aria-label="Twitter" class="social-box">t</a>
+                </div>
+            </div>
+
+            <!-- Col 2: Company -->
+            <div class="footer-col links-col">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Mobile</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">How we work?</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Contact -->
+            <div class="footer-col links-col">
+                <h3>Contact</h3>
+                <ul>
+                    <li><a href="#">Help/FAQ</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Affiliates</a></li>
+                    <li><a href="#">Property owners</a></li>
+                    <li><a href="#">Partners</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 4: More -->
+            <div class="footer-col links-col">
+                <h3>More</h3>
+                <ul>
+                    <li><a href="#">Land fees</a></li>
+                    <li><a href="#">Property</a></li>
+                    <li><a href="#">Law tips</a></li>
+                    <li><a href="#">Nadges</a></li>
+                    <li><a href="#">Privacy</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 5: Office & Newsletter -->
+            <div class="footer-col office-col">
+                <h3>Head Office</h3>
+                <p class="office-text">Xilliams Corner Wine © 2017. 1112 A Market St # Ste B22, Charlottesville, CA 45565</p>
+                
+                <h3 class="newsletter-sub-title">News letter</h3>
+                <div class="footer-newsletter-form">
+                    <input type="email" placeholder="Enter your email address" aria-label="Email address">
+                    <span class="envelope-icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff5a3c" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-left">
+                <a href="mailto:email@gmail.com" class="footer-contact-link">email@gmail.com</a>
+                <a href="tel:1234567890" class="footer-contact-link">(123) 456-7890</a>
+            </div>
+            <div class="footer-bottom-right">
+                <p>&copy; 2021 Aeyman Megha All rights reserved.</p>
+            </div>
+        </div>
+        <div class="footer-orange-bar"></div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Header styling change on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Search button interaction mock
+        document.getElementById('search-submit').addEventListener('click', () => {
+            const location = document.getElementById('search-location').value;
+            const price = document.getElementById('search-price').value;
+            const keyword = document.getElementById('search-keyword').value;
+            alert(`Đang tìm kiếm trọ tại: ${location === 'hcm' ? 'TP. Hồ Chí Minh' : location === 'hn' ? 'Hà Nội' : 'Đà Nẵng'} với mức giá: ${price} triệu VNĐ và từ khóa: "${keyword || 'Không có'}"`);
+        });
+
+        // Mobile Menu Toggle
+        const toggleBtn = document.getElementById('mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        
+        toggleBtn.addEventListener('click', () => {
+            if (navLinks.style.display === 'flex') {
+                navLinks.style.display = 'none';
+            } else {
+                navLinks.style.display = 'flex';
+                navLinks.style.flexDirection = 'column';
+                navLinks.style.position = 'absolute';
+                navLinks.style.top = '100%';
+                navLinks.style.left = '0';
+                navLinks.style.width = '100%';
+                navLinks.style.background = '#ffffff';
+                navLinks.style.padding = '20px';
+                navLinks.style.borderBottom = '1px solid #e5e7eb';
+            }
+        });
+    </script>
+</body>
+</html>
