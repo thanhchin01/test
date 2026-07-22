@@ -63,8 +63,8 @@
                 <li><a href="#about">About</a></li>
                 <li><a href="#features">Feature</a></li>
                 <li><a href="#market">Market</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#cta">Contact</a></li>
+                <li><a href="#features">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
 
             <div class="nav-actions">
@@ -382,7 +382,7 @@
     </section>
 
     <!-- Featured Property (Market) Section -->
-    <section id="rooms" class="market-section">
+    <section id="market" class="market-section">
         <div class="market-header">
             <div class="market-title-area">
                 <h2 class="section-title">Featured Property</h2>
@@ -476,7 +476,11 @@
         </div>
         
         <div class="market-actions">
-            <a href="#" class="btn-e    <!-- Unit Preview Divider Banner -->
+            <a href="#" class="btn-explore">Explore Property</a>
+        </div>
+    </section>
+
+    <!-- Unit Preview Divider Banner -->
     <section class="unit-divider-section">
         <div class="unit-divider-bg">
             <div class="unit-badge">
@@ -826,44 +830,6 @@
     </footer>
 
     <!-- Interactive Scripts -->
-    <script>
-        // Header styling change on scroll
-        window.addEventListener('scroll', () => {
-            const header = document.getElementById('header');
-            if (window.scrollY > 50) {
-                header.classList.add('scrolled');
-            } else {
-                header.classList.remove('scrolled');
-            }
-        });
-
-        // Search button interaction mock
-        document.getElementById('search-submit').addEventListener('click', () => {
-            const location = document.getElementById('search-location').value;
-            const price = document.getElementById('search-price').value;
-            const keyword = document.getElementById('search-keyword').value;
-            alert(`Đang tìm kiếm trọ tại: ${location === 'hcm' ? 'TP. Hồ Chí Minh' : location === 'hn' ? 'Hà Nội' : 'Đà Nẵng'} với mức giá: ${price} triệu VNĐ và từ khóa: "${keyword || 'Không có'}"`);
-        });
-
-        // Mobile Menu Toggle
-        const toggleBtn = document.getElementById('mobile-toggle');
-        const navLinks = document.querySelector('.nav-links');
-        
-        toggleBtn.addEventListener('click', () => {
-            if (navLinks.style.display === 'flex') {
-                navLinks.style.display = 'none';
-            } else {
-                navLinks.style.display = 'flex';
-                navLinks.style.flexDirection = 'column';
-                navLinks.style.position = 'absolute';
-                navLinks.style.top = '100%';
-                navLinks.style.left = '0';
-                navLinks.style.width = '100%';
-                navLinks.style.background = '#ffffff';
-                navLinks.style.padding = '20px';
-                navLinks.style.borderBottom = '1px solid #e5e7eb';
-            }
-        });
-    </script>
+    <script src="main.js"></script>
 </body>
 </html>
